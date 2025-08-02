@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Lora", serif;
+}
+
+.header-area h1 {
+  width: 500px;
+  margin: 0 auto;
+  color: white; /* Add this line */
+}
+
+.header-area {
+  color: white;
+  font-size: 2em;
+  background-color: black;
+  /* Remove this line: width: 500px; */
+  background-image: url(https://images.unsplash.com/photo-1468657988500-aca2be09f4c6?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  padding: 120px 0;
+}
+
+.header-area h1, p {
+  width: 500px;  /* Constrain just the text content */
+  margin: 0 auto;  /* Center the text content */
+}
+
+.container {
+  width: 500px;
+  margin: 0 auto;
+}
+
+h1,h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  color: #A0A0A0;
+  font-size: 1.5em;
+}
+
+.highlighted-text>a {
+  /* outline: 1px solid grey; */
+  text-decoration: none;
+  background-image: linear-gradient(to bottom, rgba(233, 253, 240, 1), rgba(233, 253, 240, 1));
+  color: #636363;
+  font-size: 1.4em;
+  font-style: italic;
+}
+
+a:hover{
+  /* outline: 1px solid grey; */
+  background-image: linear-gradient(to bottom, rgba(125, 255, 179, 1), rgba(125, 255, 179, 1));
+}
